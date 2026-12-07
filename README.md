@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello, I'm Raqib
 
-<!--
-**raq1263/raq1263** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+IT Infrastructure Engineer specialising in Microsoft
+cloud technologies, endpoint management and IT security.
 
-Here are some ideas to get you started:
+Currently developing practical projects involving:
+- Microsoft Azure
+- Microsoft 365
+- Microsoft Intune
+- Microsoft Entra ID
+- PowerShell automation
+- Endpoint security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
+- Microsoft AZ-104
+- Microsoft MD-102
+
+## Featured projects
+| Project | Technologies |
+|---------|--------------|
+| BYOD MAM Implementation | Intune, Entra ID, M365 |
+| Project 2 | Azure, PowerShell |
+| Project 3 | Microsoft Security |
+
+## Technical skills
+Microsoft 365 | Azure | Intune | Entra ID
+Windows Server | Active Directory | PowerShell
+Networking | Endpoint Security
+
+## Contact
+LinkedIn: [www.linkedin.com/in/raqib-ali]
