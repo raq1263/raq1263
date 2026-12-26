@@ -23,7 +23,7 @@ Currently developing practical projects involving:
 | Project | Technologies |
 |---------|--------------|
 | BYOD MAM Implementation | Intune, Entra ID, M365 |
-| Project 2 | Azure, PowerShell |
+| Entra ID Tenant-to-Tenant Migration | Entra ID, PowerShell |
 | Project 3 | Microsoft Security |
 
 ## Technical skills
